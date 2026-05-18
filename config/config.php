@@ -11,9 +11,9 @@ define('DB_DRIVER', 'postgres');
 
 define('POSTGRES_HOST', 'localhost');
 define('POSTGRES_PORT', '5432');
-define('POSTGRES_DB', 'galeria_postgres');
+define('POSTGRES_DB', 'galeria_postgres_nueva');
 define('POSTGRES_USER', 'postgres');
-define('POSTGRES_PASS', '2004');
+define('POSTGRES_PASS', '12345678');
 
 define('MAX_IMAGE_SIZE', 5 * 1024 * 1024); // 5 MB
 

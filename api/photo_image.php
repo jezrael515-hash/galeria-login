@@ -22,9 +22,16 @@ if (is_resource($imageData)) {
     $imageData = stream_get_contents($imageData);
 }
 
+if (
+    Database::driver() === 'postgres' &&
+    is_string($imageData) &&
+    str_starts_with($imageData, '\\x')
+) {
+    $imageData = hex2bin(substr($imageData, 2));
+}
+
 header('Content-Type: ' . $photo['mime_type']);
 header('Content-Length: ' . strlen($imageData));
-header('Cache-Control: private, max-age=300');
 
 echo $imageData;
 exit;
