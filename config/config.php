@@ -12,7 +12,7 @@ define('DB_DRIVER', 'mariadb');
 define('MARIADB_HOST', 'localhost');
 define('MARIADB_DB', 'galeria_mariadb');
 define('MARIADB_USER', 'root');
-define('MARIADB_PASS', '12345678');
+define('MARIADB_PASS', '123456789');
 define('MARIADB_CHARSET', 'utf8mb4');
 
 define('MAX_IMAGE_SIZE', 5 * 1024 * 1024); // 5 MB
